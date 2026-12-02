@@ -1,0 +1,6 @@
+{
+  "name": "EPAM AI Transformation & Decision Intelligence Hub",
+  "description": "Independent FIIB academic prototype examining how EPAM Systems can adapt its service mix, workforce skills, and AI-driven delivery model while protecting competitiveness and profitability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
